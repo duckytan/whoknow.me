@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2026-09-03.001",
-  "generatedAt": "2026-11-16T08:50:34.620Z",
+  "generatedAt": "2026-11-23T10:03:19.435Z",
   "source": {
     "gitRepo": "whoknow.me",
     "statusDocs": [
@@ -99,6 +99,10 @@
           {
             "week": "2026-W46",
             "count": 2
+          },
+          {
+            "week": "2026-W47",
+            "count": 1
           }
         ],
         "ciResult": "unknown",
@@ -205,6 +209,10 @@
           {
             "week": "2026-W46",
             "count": 2
+          },
+          {
+            "week": "2026-W47",
+            "count": 1
           }
         ],
         "ciResult": "pass",
@@ -314,6 +322,10 @@
           {
             "week": "2026-W46",
             "count": 2
+          },
+          {
+            "week": "2026-W47",
+            "count": 1
           }
         ],
         "ciResult": "pass",
@@ -672,12 +684,12 @@
       }
     ],
     "git": {
-      "commitsTotal": 242,
+      "commitsTotal": 243,
       "commitsByDir": {
         "root": 92,
         "whoknow-waimai": 87,
+        "whoknow-workbench": 35,
         "docs": 34,
-        "whoknow-workbench": 34,
         "whoknow-brain": 18,
         "whoknow-mart": 18,
         "\"": 7,
@@ -704,7 +716,7 @@
         "Ducky Tan": 86,
         "unknown": 73,
         "duckytan": 71,
-        "workbench-bot": 10,
+        "workbench-bot": 11,
         "DuckyPC Agent": 2
       },
       "commitTimeseries": [
@@ -763,6 +775,10 @@
         {
           "week": "2026-W46",
           "count": 2
+        },
+        {
+          "week": "2026-W47",
+          "count": 1
         }
       ],
       "branches": [
@@ -773,7 +789,7 @@
         "origin/main"
       ],
       "firstCommitAt": "2026-07-21T22:50:15+08:00",
-      "lastCommitAt": "2026-11-15T17:47:17+08:00",
+      "lastCommitAt": "2026-11-16T08:50:47Z",
       "degraded": false
     }
   },
@@ -865,6 +881,10 @@
         {
           "week": "2026-W46",
           "count": 2
+        },
+        {
+          "week": "2026-W47",
+          "count": 1
         }
       ],
       "ciResult": "unknown",
@@ -971,6 +991,10 @@
         {
           "week": "2026-W46",
           "count": 2
+        },
+        {
+          "week": "2026-W47",
+          "count": 1
         }
       ],
       "ciResult": "pass",
@@ -1080,6 +1104,10 @@
         {
           "week": "2026-W46",
           "count": 2
+        },
+        {
+          "week": "2026-W47",
+          "count": 1
         }
       ],
       "ciResult": "pass",
